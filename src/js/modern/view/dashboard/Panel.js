@@ -261,6 +261,11 @@ Ext.define('Tualo.dashboard.view.dashboard.Panel', {
                     this.set('text', v);
                 }
             }, record);
+            c.getViewModel().bind('{currentIcon}', function (v) {
+                if (!Ext.isEmpty(v)) {
+                    this.set('iconCls', v);
+                }
+            }, record);
         }
         c.on('titlechange', function (cmp, title) {
             record.set('text', title);
