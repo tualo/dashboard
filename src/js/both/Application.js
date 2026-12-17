@@ -42,7 +42,7 @@ Ext.define('Tualo.Application', {
             quickTips: true
         }
     },
-    debug: false,
+    debug: true,
     getDebug: function () {
         return this.debug;
 
